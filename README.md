@@ -10,7 +10,7 @@ Plain HTML, CSS and JavaScript. There is no build step: what is in this reposito
 | `concept/`, `governance/`, `roadmap/`, `summit/`, `programmes/`, `opportunities/` | One page each |
 | `404.html` | Shown for unknown addresses |
 | `css/style.css` | All styles |
-| `js/site.js` | Mobile menu, home page arrow, "Current phase" tag |
+| `js/site.js` | Mobile menu, home page arrow |
 | `js/globe.js` | 3D globe (three.js r128, loaded from cdnjs) |
 
 The header and footer are repeated in every page, so change them in all eight HTML files.

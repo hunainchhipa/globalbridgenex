@@ -1,4 +1,4 @@
-// Mobile menu, the home page arrow and the "Current phase" tag
+// Mobile menu and the home page arrow
 const $ = (id) => document.getElementById(id);
 const nav = $('nav'),
   menu = $('menu');
@@ -19,14 +19,6 @@ addEventListener('keydown', (e) => {
 addEventListener('pagehide', () => setMenu(false));
 
 $('down')?.addEventListener('click', () => {
-  const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
-  $('intro').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' });
+  $('intro').scrollIntoView();
   $('intro').focus({ preventScroll: true });
-});
-
-// Roadmap: data-from and data-to count quarters from Q1 2026
-const now = new Date();
-const quarter = (now.getFullYear() - 2026) * 4 + Math.floor(now.getMonth() / 3);
-document.querySelectorAll('.when.now').forEach((tag) => {
-  tag.hidden = quarter < +tag.dataset.from || quarter >= +tag.dataset.to;
 });

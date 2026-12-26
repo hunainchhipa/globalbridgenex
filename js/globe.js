@@ -14,7 +14,7 @@ try {
   let W = 0,
     H = 0;
   const size = () => {
-    W = innerWidth;
+    W = cv.clientWidth || innerWidth;
     H = cv.clientHeight || innerHeight;
     R.setSize(W, H, false);
     cam.aspect = W / H;
@@ -489,6 +489,8 @@ try {
     requestAnimationFrame(frame);
     const dt = Math.min(0.05, (ms - last) / 1000 || 0.016);
     last = ms;
+    // Phones can resize the canvas without a resize event
+    if (cv.clientWidth !== W || cv.clientHeight !== H) size();
     const s = near(spots, 0.5);
     if (!s) {
       if (shown) {

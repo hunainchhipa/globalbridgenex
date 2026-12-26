@@ -206,7 +206,7 @@ header .in {
   min-height: 44px;
 }
 .logo svg {
-  width: 46px;
+  width: 42px;
   flex: none;
 }
 .logo b {
@@ -417,14 +417,18 @@ html:not(.gl) .spot {
   font-size: clamp(23px, 2.4vw, 36px);
 }
 .card > i {
-  width: 74px;
-  height: 22px;
+  width: 56px;
+  height: 56px;
 }
 .card > i svg {
   display: block;
   width: 100%;
   height: 100%;
-  overflow: visible;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 .card li {
   border-top: 1px solid var(--line);
@@ -609,16 +613,15 @@ html:not(.gl) .spot {
 }
 .ph li i {
   position: absolute;
-  left: 0;
-  top: 1.35em;
-  width: 18px;
-  height: 9px;
-  border: 2px solid var(--c);
-  border-bottom: 0;
-  border-radius: 20px 20px 0 0;
+  left: 2px;
+  top: 1.4em;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--c);
 }
 .ph li:first-child i {
-  top: 0.45em;
+  top: 0.5em;
 }
 
 .year {
@@ -685,18 +688,17 @@ html:not(.gl) .spot {
 }
 .chips a::before {
   content: '';
-  width: 16px;
-  height: 8px;
-  border: 2px solid var(--c);
-  border-bottom: 0;
-  border-radius: 16px 16px 0 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--c);
 }
 .chips a:hover {
   background: var(--c);
   color: #14070d;
 }
 .chips a:hover::before {
-  border-color: #14070d;
+  background: #14070d;
 }
 
 #next .in {

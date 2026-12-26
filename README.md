@@ -13,6 +13,8 @@ Plain HTML, CSS and JavaScript. There is no build step: what is in this reposito
 | `js/site.js` | Mobile menu, home page arrow |
 | `js/globe.js` | 3D globe (three.js r128, loaded from cdnjs) |
 
+After changing the CSS or JavaScript, raise the number in `?v=2` in all eight HTML files. Without that, returning visitors can see the old version for a while.
+
 The header and footer are repeated in every page, so change them in all eight HTML files.
 
 ## Preview
